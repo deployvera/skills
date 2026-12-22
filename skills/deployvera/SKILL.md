@@ -30,7 +30,7 @@ DeployVera is managed Docker hosting operated from Türkiye. You connect a Git r
 
 ## Plans
 
-Plan names are Free (restricted), Studio and Agency; read the current list and limits from the catalog. The free plan needs no card. It does not include custom domains, automatic deploy on Git push, WebSocket connections (requests get HTTP 426), preview password protection, custom TCP/UDP ports, client IP mode or error tracking. It does include managed databases and an HTTPS subdomain. If a user needs one of the excluded features, say so before they deploy. Plans are bought or changed only in the panel: https://deployvera.com/clientarea
+Plan names are Free (restricted), Studio and Agency; read the current list and limits from the catalog. The free plan needs no card. It does not include custom domains, automatic deploy on Git push, WebSocket connections (requests get HTTP 426), preview password protection, custom TCP/UDP ports or error tracking. It does include managed databases and an HTTPS subdomain. If a user needs one of the excluded features, say so before they deploy. Plans are bought or changed only in the panel: https://deployvera.com/clientarea
 
 ## Deploying
 
